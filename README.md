@@ -7,7 +7,7 @@ A small PHP + MySQL web application for a visitor photo slideshow. Visitors subm
 - PHP 8.1+ (PDO, Fileinfo, GD/getimagesize support)
 - MySQL 8+ or MariaDB
 - HTML, CSS and vanilla JavaScript
-- XAMPP is a convenient local development environment
+- WAMPP(windows os) is a convenient local development environment can use XAMPP(any os),LAMP(linux os),MAMP (mac os)
 
 ## Features
 
@@ -20,10 +20,10 @@ A small PHP + MySQL web application for a visitor photo slideshow. Visitors subm
 - Admin login and photo hide/moderation action
 - Display refreshes periodically to discover new uploads
 
-## Setup with XAMPP (Windows)
+## Setup with WAMPP (Windows)
 
 1. Install and start **Apache** and **MySQL** in XAMPP.
-2. Copy this project folder into `C:\\xampp\\htdocs\\visitor_photo_slideshow`.
+2. Copy this project folder into `C:\\wampp\\htdocs\\visitor_photo_slideshow`.
 3. Open `http://localhost/phpmyadmin`, select **Import**, and import `database.sql`. This creates the database named `student`.
 4. Copy `.env.example` to `.env`. For a default XAMPP setup, `DB_USER=root` and `DB_PASS=` are often correct. Set a strong `ADMIN_PASSWORD`.
 5. Ensure PHP has `pdo_mysql` and `fileinfo` enabled. The `uploads` folder must be writable by the web server.
