@@ -22,10 +22,10 @@ A small PHP + MySQL web application for a visitor photo slideshow. Visitors subm
 
 ## Setup with WAMPP (Windows)
 
-1. Install and start **Apache** and **MySQL** in XAMPP.
-2. Copy this project folder into `C:\\wampp\\htdocs\\visitor_photo_slideshow`.
+1. Install and start **Apache** and **MySQL** in WAMPP.
+2. Copy this project folder into `C:\\wampp\\www\\visitor_photo_slideshow`.
 3. Open `http://localhost/phpmyadmin`, select **Import**, and import `database.sql`. This creates the database named `student`.
-4. Copy `.env.example` to `.env`. For a default XAMPP setup, `DB_USER=root` and `DB_PASS=` are often correct. Set a strong `ADMIN_PASSWORD`.
+4. Copy `.env.example` to `.env`. For a default WAMPP setup, `DB_USER=root` and `DB_PASS=` are often correct. Set a strong `ADMIN_PASSWORD`.
 5. Ensure PHP has `pdo_mysql` and `fileinfo` enabled. The `uploads` folder must be writable by the web server.
 6. Visit `http://localhost/visitor_photo_slideshow/`.
 7. Open `http://localhost/visitor_photo_slideshow/display.php` on the TV/computer.
