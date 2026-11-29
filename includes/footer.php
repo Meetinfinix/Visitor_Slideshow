@@ -1,0 +1,1 @@
+<footer class="footer">Visitor Photo Slideshow · Share only photos you have permission to display.</footer></body></html>
